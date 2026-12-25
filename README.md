@@ -1,3 +1,4 @@
+<img width="1200" height="196" alt="blackhole" src="https://github.com/user-attachments/assets/22f4989d-8b07-402a-a696-20c1ba8d7ef1" />
 <p align="center">
   <img src="blackhole.gif" width="100%" alt="Animated black hole" />
 </p>
